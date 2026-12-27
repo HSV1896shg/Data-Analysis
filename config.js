@@ -2,6 +2,6 @@
 // Nur den PUBLISHABLE Key verwenden, niemals den Secret Key.
 'use strict';
 const CONFIG = {
-  url: '',
-  key: ''
+  url: 'https://konxzvqsoxtxgpdbilaj.supabase.co'
+  key: 'sb_publishable_qvIGMhEmUVvW927XnFnElg__Bq4gsn1'
 };
