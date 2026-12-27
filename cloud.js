@@ -87,7 +87,7 @@ const panel = () => !cloud?.refresh
      <button class="btn" data-sync ${syncing ? 'disabled' : ''}>Jetzt synchronisieren</button> <button class="btn" data-logout>Abmelden</button><p role="status">${esc(note)}</p>`;
 const importView = views.more, startView = views.start;
 views.more = () => panel() + importView().replace('Alles bleibt in diesem Browser, nichts wird übertragen.', 'Dateiimporte bleiben in diesem Browser.');
-views.start = () => (cloud?.refresh ? `<p class="mute">${stampText()}</p><button class="btn" data-sync ${syncing ? 'disabled' : ''}>Synchronisieren</button><p role="status">${esc(note)}</p>` : '') + startView();
+views.start = () => (cloud?.refresh ? `<p class="mute">${stampText()}</p><button class="btn" data-sync ${syncing ? 'disabled' : ''}>Synchronisieren</button><p role="status">${esc(note)}</p>` : panel()) + startView();
 
 document.addEventListener('click', async e => {
   const t = e.target.closest('[data-connect],[data-sync],[data-logout]');

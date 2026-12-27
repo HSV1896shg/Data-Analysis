@@ -86,3 +86,7 @@ progress::-moz-progress-bar{background:var(--teal)}
 @media(min-width:1200px){.kpis{grid-template-columns:repeat(6,minmax(0,1fr))}}
 .cockpit svg.bars{width:100%;height:170px}
 .connect input[hidden]{display:none}
+nav a{min-width:0;flex:1 1 0;white-space:nowrap}
+@media(max-width:799px){nav{padding-left:2px;padding-right:2px}nav a{font-size:.625rem;letter-spacing:-.01em}}
+@media(min-width:800px){nav a{flex:none}}
+@media(display-mode:standalone) and (max-width:799px){nav{padding-bottom:calc(18px + env(safe-area-inset-bottom));padding-left:10px;padding-right:10px}body{padding-bottom:calc(104px + env(safe-area-inset-bottom))}}

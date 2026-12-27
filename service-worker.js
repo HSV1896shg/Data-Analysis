@@ -1,5 +1,5 @@
 // Bei jeder neuen Version die Nummer erhöhen
-const CACHE = 'garmin-pulse-1.3';
+const CACHE = 'garmin-pulse-1.5';
 const FILES = ['./', 'index.html', 'style.css', 'demo-data.js', 'app.js', 'boot.js', 'config.js', 'import.js', 'game.js', 'coach.js', 'cloud.js', 'design.js', 'analysis.js', 'manifest.json', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys()
